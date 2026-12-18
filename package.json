@@ -38,7 +38,7 @@
     "@babel/plugin-transform-runtime": "^7.23.9",
     "@babel/preset-env": "^7.23.9",
     "@data-fair/dev-server": "^1.12.0",
-    "@vitejs/plugin-vue": "^5.0.4",
+    "@vitejs/plugin-vue": "^5.2.4",
     "babel-preset-vue": "^2.0.2",
     "cors": "^2.8.5",
     "cross-env": "^7.0.3",
@@ -51,7 +51,7 @@
     "rollup-plugin-visualizer": "^5.12.0",
     "sass": "^1.70.0",
     "unplugin-fonts": "^1.1.1",
-    "vite": "^5.1.2",
+    "vite": "^8.4.4",
     "vite-plugin-commonjs": "^0.10.1"
   }
 }
