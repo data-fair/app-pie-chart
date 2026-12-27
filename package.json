@@ -37,7 +37,7 @@
     "@babel/plugin-syntax-dynamic-import": "^7.8.3",
     "@babel/plugin-transform-runtime": "^7.23.9",
     "@babel/preset-env": "^7.23.9",
-    "@data-fair/dev-server": "^1.12.0",
+    "@data-fair/dev-server": "^2.7.0",
     "@vitejs/plugin-vue": "^5.0.4",
     "babel-preset-vue": "^2.0.2",
     "cors": "^2.8.5",
